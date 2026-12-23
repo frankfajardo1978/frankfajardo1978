@@ -23,9 +23,9 @@ Mi correo electrónico es frankfajardo1978@gmail.com y mi perfil de GitHub: http
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
+1. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/frankfajardo1978](https://github.com/frankfajardo1978/frankfajardo1978)<br>
 2. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
 3. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
-4. ❗️ Opened issue [#3](https://github.com/frankfajardo1978/primrepo/issues/3) in [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
-5. ✔️ Closed issue [#3](https://github.com/frankfajardo1978/primrepo/issues/3) in [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
+4. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
+5. ❗️ Opened issue [#3](https://github.com/frankfajardo1978/primrepo/issues/3) in [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
 <!--RECENT_ACTIVITY:end-->
