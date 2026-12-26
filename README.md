@@ -24,8 +24,8 @@ Mi correo electrónico es frankfajardo1978@gmail.com y mi perfil de GitHub: http
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/frank3](https://github.com/frankfajardo1978/frank3)<br>
-2. ✌️ Released [v.0.1](https://github.com/frankfajardo1978/repoparareleases/releases/tag/v.0%2C1) in [frankfajardo1978/repoparareleases](https://github.com/frankfajardo1978/repoparareleases)<br>
-3. 💪 Opened PR [#1](undefined) in [frankfajardo1978/frank3](https://github.com/frankfajardo1978/frank3)<br>
-4. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/frankfajardo1978](https://github.com/frankfajardo1978/frankfajardo1978)<br>
-5. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/primrepo](https://github.com/frankfajardo1978/primrepo)<br>
+2. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/frank3](https://github.com/frankfajardo1978/frank3)<br>
+3. ✌️ Released [v.0.1](https://github.com/frankfajardo1978/repoparareleases/releases/tag/v.0%2C1) in [frankfajardo1978/repoparareleases](https://github.com/frankfajardo1978/repoparareleases)<br>
+4. 💪 Opened PR [#1](undefined) in [frankfajardo1978/frank3](https://github.com/frankfajardo1978/frank3)<br>
+5. ⬆️ Pushed undefined commit(s) to [frankfajardo1978/frankfajardo1978](https://github.com/frankfajardo1978/frankfajardo1978)<br>
 <!--RECENT_ACTIVITY:end-->
